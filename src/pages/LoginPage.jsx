@@ -73,9 +73,10 @@ export default function LoginPage() {
             />
           </div>
 
-          <button className="btn btn-primary w-100 mt-2">
+          <button type="submit" className="btn btn-primary w-100 mt-2">
             Se connecter
           </button>
+
         </form>
       </div>
     </div>

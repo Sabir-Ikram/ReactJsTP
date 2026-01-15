@@ -1,0 +1,10 @@
+# Optional: Google-managed SSL certificate for HTTPS
+# Uncomment and apply this after your Ingress has a public IP
+#
+# apiVersion: networking.gke.io/v1
+# kind: ManagedCertificate
+# metadata:
+#   name: library-cert
+# spec:
+#   domains:
+#   - your-domain.com  # Replace with your actual domain
